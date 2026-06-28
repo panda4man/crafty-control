@@ -1,0 +1,34 @@
+# Environment / secrets
+.env
+.env.*
+!.env.example
+
+# OS/editor junk
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+
+# Crafty runtime folders
+# Keep the parent folders in Git, ignore their generated contents.
+
+/docker/backups/**
+!/docker/backups/
+!/docker/backups/.gitkeep
+
+/docker/logs/**
+!/docker/logs/
+!/docker/logs/.gitkeep
+
+/docker/servers/**
+!/docker/servers/
+!/docker/servers/.gitkeep
+
+/docker/import/**
+!/docker/import/
+!/docker/import/.gitkeep
+
+/docker/config/**
+!/docker/config/
+!/docker/config/.gitkeep
